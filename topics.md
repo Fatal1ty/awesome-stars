@@ -234,6 +234,7 @@
 - [terraform](#terraform)
 - [testing](#testing)
 - [text-to-speech](#text-to-speech)
+- [tiktok](#tiktok)
 - [tui](#tui)
 - [twitter](#twitter)
 - [typescript](#typescript)
@@ -2923,6 +2924,11 @@
 ## text-to-speech 
 
 - [tarpetos/mimvox](https://github.com/tarpetos/mimvox) - Clone your own voice on your own computer: speak any text in 70 languages and dub videos into another language in your voice. Fully local.
+
+## tiktok 
+
+- [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) - The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
+- [imputnet/cobalt](https://github.com/imputnet/cobalt) - best way to save what you love
 
 ## tui 
 
