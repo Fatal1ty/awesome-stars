@@ -89,7 +89,6 @@
 - [meta/pyre2](https://github.com/meta/pyre2) - Python wrapper for RE2
 - [ChrisKnott/Algojammer](https://github.com/ChrisKnott/Algojammer) - An experimental code editor for writing algorithms
 - [aria2/aria2](https://github.com/aria2/aria2) - aria2 is a lightweight multi-protocol & multi-source, cross platform download utility operated in command-line. It supports HTTP/HTTPS, FTP, SFTP, BitTorrent and Metalink.
-- [SethMMorton/fastnumbers](https://github.com/SethMMorton/fastnumbers) - Super-fast and clean conversions to numbers for Python.
 - [zerotier/ZeroTierOne](https://github.com/zerotier/ZeroTierOne) - A Smart Ethernet Switch for Earth
 - [simsong/tcpflow](https://github.com/simsong/tcpflow) - TCP/IP packet demultiplexer. Download from:
 - [meta/rocksdb](https://github.com/meta/rocksdb) - A library that provides an embeddable, persistent key-value store for fast storage.
@@ -662,6 +661,7 @@
 - [pydantic/pydantic](https://github.com/pydantic/pydantic) - Data validation using Python type hints
 - [bchao1/bullet](https://github.com/bchao1/bullet) - 🚅 Interactive prompts made simple. Build a prompt like stacking blocks.
 - [encode/databases](https://github.com/encode/databases) - Async database support for Python. 🗄
+- [SethMMorton/fastnumbers](https://github.com/SethMMorton/fastnumbers) - Super-fast and clean conversions to numbers for Python.
 - [smacke/ffsubsync](https://github.com/smacke/ffsubsync) - Automagically synchronize subtitles with video.
 - [Fatal1ty/aiobroker](https://github.com/Fatal1ty/aiobroker) - 
 - [python-trio/purerpc](https://github.com/python-trio/purerpc) - Native, async Python gRPC client and server implementation supporting asyncio, uvloop, and trio
