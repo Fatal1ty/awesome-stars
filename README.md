@@ -531,7 +531,7 @@
 - [yandex/gixy](https://github.com/yandex/gixy) - Nginx configuration static analyzer
 - [tonybaloney/perflint](https://github.com/tonybaloney/perflint) - Python Linter for performance anti patterns
 - [pywebio/PyWebIO](https://github.com/pywebio/PyWebIO) - Write interactive web app in script way.
-- [swansonk14/typed-argument-parser](https://github.com/swansonk14/typed-argument-parser) - Typed argument parser for Python
+- [swansonk14/typed-argument-parser](https://github.com/swansonk14/typed-argument-parser) - Typed Argument Parser (Tap): a typed modernization of Python's argparse that can also convert functions, classes, dataclasses, and Pydantic models into CLIs
 - [hylang/hy](https://github.com/hylang/hy) - A dialect of Lisp that's embedded in Python
 - [openzim/zimit](https://github.com/openzim/zimit) - Make a ZIM file from any Web site and surf offline!
 - [VeNoMouS/cloudscraper](https://github.com/VeNoMouS/cloudscraper) - A Python module to bypass Cloudflare's anti-bot page.
@@ -810,6 +810,7 @@
 
 ## Rust 
 
+- [newfpv/YaJarvis](https://github.com/newfpv/YaJarvis) - Живой ИИ (Gemini, ChatGPT, Grok, ElevenLabs), музыка без Алисы и умный дом прямо на Яндекс Станции. Чистый Rust, без ПК и сервера 24/7.
 - [anomalyco/rune](https://github.com/anomalyco/rune) - Rune: Native UI framework
 - [tarpetos/mimvox](https://github.com/tarpetos/mimvox) - Clone your own voice on your own computer: speak any text in 70 languages and dub videos into another language in your voice. Fully local.
 - [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura) - The headless browser for AI agents and web scraping
